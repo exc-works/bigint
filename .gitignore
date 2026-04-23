@@ -1,0 +1,6 @@
+.idea
+build
+.cache
+.gocache
+coverage.out
+
